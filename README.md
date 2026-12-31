@@ -233,7 +233,7 @@ doctype html   ejejf fnw lnfnwl
           <h2>Have a project in mind?</h2>
           <p class="intro">Tell me what you’re making and what you need.</p>
         </div>
-        <a class="button" href="mailto:hello@example.com">Get in touch <span aria-hidden="true">↗</span></a>
+        <a class="button" href="mailto:helloT1@gmail.com">Get in touch <span aria-hidden="true">↗</span></a>
       </section>
     </main>
 
