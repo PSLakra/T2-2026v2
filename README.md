@@ -4,7 +4,7 @@ doctype html   ejejf fnw lnfnwl
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Independent designer and writer creating thoughtful websites and creative work.">
-  <title>Luca J. Davis — Designer & Writer</title>
+  <title>Lucas Menzoo — Designer & Writer</title>
 
   <style>
     :root {
@@ -238,8 +238,8 @@ doctype html   ejejf fnw lnfnwl
     </main>
 
     <footer>
-      <span>© <span id="year"></span> Luca J. Davis</span>
-      <span>Made with care in Portland, Oregon</span>
+      <span>© <span id="year"></span> Lucas Minzzoo</span>
+      <span>Made with care in Pundajj, Ormazzi</span>
     </footer>
   </div>
 
